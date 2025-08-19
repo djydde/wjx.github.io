@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人简介 - 王佳兴</title>
+    <!-- 引入Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入Font Awesome图标 -->
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    
+    <!-- 简单配置 -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2563eb',
+                        accent: '#4f46e5'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        .skill-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+    <!-- 主容器 -->
+    <div class="max-w-4xl mx-auto px-4 py-12 md:py-20">
+        <!-- 头部信息 -->
+        <header class="text-center mb-12">
+            <!-- 头像 -->
+            <div class="w-32 h-32 mx-auto mb-6 rounded-full overflow-hidden border-4 border-white shadow-md">
+                <img src="https://picsum.photos/id/1025/200/200" alt="王佳兴的照片" class="w-full h-full object-cover">
+            </div>
+            
+            <!-- 基本信息 -->
+            <h1 class="text-3xl md:text-4xl font-bold mb-2">王佳兴</h1>
+            <p class="text-xl text-gray-600 mb-4">建模设计师 | 剪辑/ps 爱好者</p>
+            <p class="text-gray-500 max-w-lg mx-auto">专注于创建直观、美观且高品质的作品，无工作经验</p>
+        </header>
+        
+        <!-- 关于我 -->
+        <section class="mb-16 bg-white p-6 md:p-8 rounded-xl shadow-sm">
+            <h2 class="text-2xl font-bold mb-4 flex items-center">
+                <i class="fa fa-user-circle text-primary mr-3"></i>关于我
+            </h2>
+            <div class="border-t border-gray-100 pt-4">
+                <p class="mb-3">毕业于河北美术学院，曾获得学校组织的新媒体艺术奖，参与过行为艺术结课展览布置工作。</p>
+                <p>擅长建模软件、海报设计和视频剪辑，通过较强的学习能力，提升作品品质。</p>
+            </div>
+        </section>
+        
+        <!-- 技能 -->
+        <section class="mb-16 bg-white p-6 md:p-8 rounded-xl shadow-sm">
+            <h2 class="text-2xl font-bold mb-4 flex items-center">
+                <i class="fa fa-star text-primary mr-3"></i>技能
+            </h2>
+            <div class="border-t border-gray-100 pt-4 grid grid-cols-1 md:grid-cols-2 gap-4">
+                <!-- 技能组1 -->
+                <div>
+                    <h3 class="font-medium mb-2">设计技能</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-blue-50 text-primary rounded-full text-sm">3d设计</span>
+                        <span class="px-3 py-1 bg-blue-50 text-primary rounded-full text-sm">海报设计</span>
+                        <span class="px-3 py-1 bg-blue-50 text-primary rounded-full text-sm">视频剪辑</span>
+                        <span class="px-3 py-1 bg-blue-50 text-primary rounded-full text-sm">用户研究</span>
+                    </div>
+                </div>
+                
+                <!-- 技能组2 -->
+                <div>
+                    <h3 class="font-medium mb-2">工具</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-purple-50 text-accent rounded-full text-sm">Blender</span>
+                        <span class="px-3 py-1 bg-purple-50 text-accent rounded-full text-sm">Unewal Engine</span>
+                        <span class="px-3 py-1 bg-purple-50 text-accent rounded-full text-sm">3ds Max</span>
+                        <span class="px-3 py-1 bg-purple-50 text-accent rounded-full text-sm">剪影</span>
+                        <span class="px-3 py-1 bg-purple-50 text-accent rounded-full text-sm">Photoshop</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 联系方式 -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm">
+            <h2 class="text-2xl font-bold mb-4 flex items-center">
+                <i class="fa fa-envelope text-primary mr-3"></i>联系方式
+            </h2>
+            <div class="border-t border-gray-100 pt-4 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <a href="mailto:wangxm@example.com" class="flex items-center text-gray-700 hover:text-primary transition-colors">
+                    <i class="fa fa-at w-6"></i>
+                    <span>djydde@163.com</span>
+                </a>
+                <a href="tel:19333799806" class="flex items-center text-gray-700 hover:text-primary transition-colors">
+                    <i class="fa fa-phone w-6"></i>
+                    <span>193-3379-9806</span>
+                </a>
+                <a href="file:///C:/Users/djydd/Downloads/%E7%BD%91%E9%A1%B5%E4%BB%A3%E7%A0%81/1.html" target="_blank" class="flex items-center text-gray-700 hover:text-primary transition-colors">
+                    <i class="fa fa-globe w-6"></i>
+                    <span>作品集网站</span>
+                </a>
+                <a href="https://github.com/wangxm" target="_blank" class="flex items-center text-gray-700 hover:text-primary transition-colors">
+                    <i class="fa fa-github w-6"></i>
+                    <span>GitHub</span>
+                </a>
+            </div>
+        </section>
+        
+        <!-- 页脚 -->
+        <footer class="mt-16 text-center text-gray-500 text-sm">
+            <p>&copy; 2023 王佳兴的个人简介</p>
+        </footer>
+    </div>
+
+    <!-- 简单交互效果 -->
+    <script>
+        // 为所有链接添加悬停动画效果
+        document.querySelectorAll('a').forEach(link => {
+            link.addEventListener('mouseenter', function() {
+                this.classList.add('translate-x-1');
+                this.style.transition = 'transform 0.2s ease';
+            });
+            
+            link.addEventListener('mouseleave', function() {
+                this.classList.remove('translate-x-1');
+            });
+        });
+    </script>
+</body>
+</html>
